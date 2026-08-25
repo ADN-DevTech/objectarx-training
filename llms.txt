@@ -12,6 +12,8 @@ There is no API; the content is static and safe to fetch, summarize, or index in
 
 - [Tutorial (all 8 lessons)](ObjectARX-Beginner-Tutorial.html): The full tutorial, read top to bottom.
 - [README](README.md): Repo overview, prerequisites, and contents summary.
+- [VS2026 workload config](acad.vs2026.vsconfig): Importable Visual Studio Installer config that selects
+  the exact components the tutorial needs (Desktop C++, ATL, MFC) in one step.
 
 ## Solutions
 
@@ -31,4 +33,11 @@ Finished reference projects per lesson, for comparison if you get stuck:
 
 - AutoCAD 2027 (64-bit)
 - ObjectARX 2027 SDK
-- Visual Studio 2026 with the "Desktop development with C++" workload
+- Visual Studio 2026 with the "Desktop development with C++" workload, plus the ATL and MFC optional
+  components (later lessons need them). Import [acad.vs2026.vsconfig](acad.vs2026.vsconfig) via the
+  Visual Studio Installer to select all of these in one step.
+
+## Contact
+
+Questions, errors, or suggestions about the tutorial: reach out to us at "myfirstplugin"
+<myfirstplugin@autodesk.com>.
